@@ -1,0 +1,194 @@
+{
+  "name": "Reze — Flower Garden",
+  "description": "A dark violet theme with cherry-blossom pink accents, inspired by Reze.",
+  "authors": [
+    {
+      "name": "Raku"
+    }
+  ],
+  "spec": 2,
+  "semanticColors": {
+    "HEADER_PRIMARY": [
+      "#F5D8EA",
+      "#51283F",
+      "#F5D8EA"
+    ],
+    "HEADER_SECONDARY": [
+      "#D9AFCB",
+      "#76516A",
+      "#D9AFCB"
+    ],
+    "TEXT_NORMAL": [
+      "#F0DCE9",
+      "#3B2433",
+      "#F0DCE9"
+    ],
+    "TEXT_MUTED": [
+      "#B99AAA",
+      "#806B78",
+      "#B99AAA"
+    ],
+    "TEXT_LINK": [
+      "#F29BC8",
+      "#A83E76",
+      "#F29BC8"
+    ],
+    "INTERACTIVE_NORMAL": [
+      "#D9A4C2",
+      "#8B456B",
+      "#D9A4C2"
+    ],
+    "INTERACTIVE_HOVER": [
+      "#F2B5D5",
+      "#A94F80",
+      "#F2B5D5"
+    ],
+    "INTERACTIVE_ACTIVE": [
+      "#FFCCE4",
+      "#6F294F",
+      "#FFCCE4"
+    ],
+    "INTERACTIVE_MUTED": [
+      "#76566A",
+      "#BCA4B0",
+      "#76566A"
+    ],
+    "BACKGROUND_PRIMARY": [
+      "#171019",
+      "#F6EAF1",
+      "#09070B"
+    ],
+    "BACKGROUND_SECONDARY": [
+      "#211622",
+      "#EEDDE7",
+      "#100B12"
+    ],
+    "BACKGROUND_SECONDARY_ALT": [
+      "#281B29",
+      "#E7D4E0",
+      "#130D15"
+    ],
+    "BACKGROUND_TERTIARY": [
+      "#100C13",
+      "#EADBE4",
+      "#050407"
+    ],
+    "BACKGROUND_ACCENT": [
+      "#59334D",
+      "#D9B3C8",
+      "#382034"
+    ],
+    "BACKGROUND_FLOATING": [
+      "#211622",
+      "#F6EAF1",
+      "#100B12"
+    ],
+    "BACKGROUND_MOBILE_PRIMARY": [
+      "#171019",
+      "#F6EAF1",
+      "#09070B"
+    ],
+    "BACKGROUND_MOBILE_SECONDARY": [
+      "#211622",
+      "#EEDDE7",
+      "#100B12"
+    ],
+    "BACKGROUND_NESTED_FLOATING": [
+      "#211622",
+      "#EEDDE7",
+      "#100B12"
+    ],
+    "BACKGROUND_MESSAGE_HOVER": [
+      "#352237",
+      "#E6D1DE",
+      "#211426"
+    ],
+    "BACKGROUND_MODIFIER_HOVER": [
+      "#493044",
+      "#E2C9D8",
+      "#302034"
+    ],
+    "BACKGROUND_MODIFIER_ACTIVE": [
+      "#59334D",
+      "#D9B3C8",
+      "#382034"
+    ],
+    "BACKGROUND_MODIFIER_SELECTED": [
+      "#59334D",
+      "#D9B3C8",
+      "#382034"
+    ],
+    "BACKGROUND_MODIFIER_ACCENT": [
+      "#493044",
+      "#DCC6D4",
+      "#302034"
+    ],
+    "SCROLLBAR_THIN_THUMB": [
+      "#87536F",
+      "#C28AA8",
+      "#87536F"
+    ],
+    "SCROLLBAR_THIN_TRACK": [
+      "#211622",
+      "#EEDDE7",
+      "#100B12"
+    ],
+    "SCROLLBAR_AUTO_THUMB": [
+      "#87536F",
+      "#C28AA8",
+      "#87536F"
+    ],
+    "SCROLLBAR_AUTO_TRACK": [
+      "#211622",
+      "#EEDDE7",
+      "#100B12"
+    ],
+    "CHANNELTEXTAREA_BACKGROUND": [
+      "#281B29",
+      "#E7D4E0",
+      "#130D15"
+    ],
+    "CHANNELS_DEFAULT": [
+      "#C18EAC",
+      "#8B5874",
+      "#C18EAC"
+    ],
+    "TEXT_DANGER": [
+      "#FF6B91",
+      "#C52F5C",
+      "#FF6B91"
+    ],
+    "KEYBOARD": [
+      "#171019",
+      "#F6EAF1",
+      "#09070B"
+    ]
+  },
+  "rawColors": {
+    "PRIMARY_100": "#FFE8F3",
+    "PRIMARY_200": "#F5C6DE",
+    "PRIMARY_300": "#D98BB8",
+    "PRIMARY_360": "#C66C9D",
+    "PRIMARY_400": "#A84D7C",
+    "PRIMARY_500": "#793653",
+    "PRIMARY_600": "#211622",
+    "PRIMARY_630": "#281B29",
+    "PRIMARY_660": "#302034",
+    "PRIMARY_700": "#171019",
+    "PRIMARY_800": "#100C13",
+    "BRAND_260": "#F2B5D5",
+    "BRAND_360": "#D98BB8",
+    "BRAND_500": "#C66C9D",
+    "BRAND_560": "#A84D7C",
+    "WHITE_500": "#FFF4FA",
+    "YELLOW_300": "#F2C98B",
+    "GREEN_360": "#91C9A7",
+    "RED_400": "#FF6B91"
+  },
+  "background": {
+    "blur": 2,
+    "url": "https://raw.githubusercontent.com/Rakuu27/reze-revenge-theme/main/reze-background.jpg",
+    "alpha": 0.86,
+    "color": "#171019"
+  }
+}
