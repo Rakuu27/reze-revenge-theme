@@ -9,31 +9,31 @@
   "spec": 2,
   "semanticColors": {
     "HEADER_PRIMARY": [
-      "#F8E8F5"
+      "#DCA7FF"
     ],
     "HEADER_SECONDARY": [
-      "#D8B9D8"
+      "#C78BEF"
     ],
     "TEXT_NORMAL": [
       "#F5E8F4"
     ],
     "TEXT_MUTED": [
-      "#C3A7C5"
+      "#B98BD6"
     ],
     "TEXT_LINK": [
-      "#FF91C8"
+      "#FF8DCE"
     ],
     "INTERACTIVE_NORMAL": [
-      "#DDB6EF"
+      "#CFA0FF"
     ],
     "INTERACTIVE_HOVER": [
-      "#F2B8E7"
+      "#E4B5FF"
     ],
     "INTERACTIVE_ACTIVE": [
-      "#FFE7FA"
+      "#F4D5FF"
     ],
     "INTERACTIVE_MUTED": [
-      "#80658D"
+      "#87649D"
     ],
     "BACKGROUND_PRIMARY": [
       "#171020"
@@ -93,7 +93,7 @@
       "#281B36"
     ],
     "CHANNELS_DEFAULT": [
-      "#CDA7D4"
+      "#D6A0F0"
     ],
     "TEXT_DANGER": [
       "#FF789F"
@@ -105,7 +105,7 @@
       "#F5E8F4"
     ],
     "TEXT_BRAND": [
-      "#D59BEA"
+      "#D18AFF"
     ],
     "TEXT_POSITIVE": [
       "#9BCFB3"
@@ -162,10 +162,10 @@
     "PRIMARY_660": "#30203F",
     "PRIMARY_700": "#171020",
     "PRIMARY_800": "#100B17",
-    "BRAND_260": "#F2B8E7",
-    "BRAND_360": "#D59BEA",
-    "BRAND_500": "#B47BD4",
-    "BRAND_560": "#985FC0",
+    "BRAND_260": "#E4B5FF",
+    "BRAND_360": "#D18AFF",
+    "BRAND_500": "#B66BE0",
+    "BRAND_560": "#914BC0",
     "WHITE_500": "#FFF5FC",
     "YELLOW_300": "#F2D19A",
     "GREEN_360": "#9BCFB3",
