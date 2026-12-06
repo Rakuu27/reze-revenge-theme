@@ -1,28 +1,22 @@
 # Reze — Violet Afterglow
 
-A Reze-inspired Revenge theme: near-black plum surfaces, electric violet accents, cherry-blossom pink highlights, and the original Reze background.
+A Reze-inspired Revenge theme with dark plum surfaces, electric violet accents, cherry-blossom pink text accents, and the original Reze background.
 
-## Install the theme now
+## Install (new Revenge Themes system)
 
-This repository keeps a legacy theme JSON for the official **Legacy Themes** importer:
+1. Open Discord → **Settings → Revenge → Themes**.
+2. Open **Manage theme plugins** → **+** and add the theme plugin from a repository that publishes a built ZIP.
+3. Select **Violet Afterglow** under **Colors**.
+4. In the Colors page settings, set Background to **From theme**.
+5. Tap **Reload to apply changes** if Revenge offers it.
 
-1. In Discord, open **Settings → Revenge → Themes**.
-2. Open **Manage theme plugins** and install **Legacy Themes** if it is not already installed.
-3. Open the Legacy Themes plugin settings and import this URL:
+## Legacy importer
 
-   `https://raw.githubusercontent.com/Rakuu27/reze-revenge-theme/main/reze.json`
+The root `reze.json` includes both older Vendetta/Bunny color token names and newer Discord semantic token names. Import it using the Legacy Themes plugin if you prefer that route.
 
-4. Return to **Themes → Colors** and select **Reze — Violet Afterglow**.
-5. Set Background to **From theme** and reload if prompted.
+Raw URL:
+`https://raw.githubusercontent.com/Rakuu27/reze-revenge-theme/main/reze.json`
 
-## Current Themes API source
+## Important
 
-`themes/reze-violet-afterglow/` contains the current Revenge Themes API plugin source. It registers the same palette with the current API and is kept alongside the legacy JSON for compatibility. It is source code, not a prebuilt install ZIP yet.
-
-## About effects
-
-The official Themes API supports colors, backgrounds, fonts, icons, and emoji packs. It does **not** expose animated text glow or tap-ripple effects. Those need a separate UI plugin that hooks Discord components; this repository does not pretend those effects are included in the color theme.
-
-## Background
-
-The theme keeps the original image URL unchanged, with blur set to zero and full opacity. Background crop behavior is controlled by Discord's background component and may vary by screen.
+This repository contains the theme JSON and the current Themes API plugin source. The source directory is not a built plugin ZIP yet, so it cannot be installed by pasting the GitHub repository URL into the plugin manager. The current Revenge Themes API supports color palettes and backgrounds; animated text glow and tap spark/ripple effects require a separate UI plugin and are not part of this color theme.
