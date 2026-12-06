@@ -1,6 +1,6 @@
 {
-  "name": "Reze — Flower Garden",
-  "description": "A dark violet theme with cherry-blossom pink accents, inspired by Reze.",
+  "name": "Reze — Violet Afterglow",
+  "description": "A dark plum and electric violet theme with cherry-blossom pink accents. Keeps the original Reze background sharp.",
   "authors": [
     {
       "name": "Raku"
@@ -9,124 +9,124 @@
   "spec": 2,
   "semanticColors": {
     "HEADER_PRIMARY": [
-      "#F5D8EA"
+      "#F8E8F5"
     ],
     "HEADER_SECONDARY": [
-      "#D9AFCB"
+      "#D8B9D8"
     ],
     "TEXT_NORMAL": [
-      "#F0DCE9"
+      "#F5E8F4"
     ],
     "TEXT_MUTED": [
-      "#B99AAA"
+      "#C3A7C5"
     ],
     "TEXT_LINK": [
-      "#F29BC8"
+      "#FF91C8"
     ],
     "INTERACTIVE_NORMAL": [
-      "#D9A4C2"
+      "#DDB6EF"
     ],
     "INTERACTIVE_HOVER": [
-      "#F2B5D5"
+      "#F2B8E7"
     ],
     "INTERACTIVE_ACTIVE": [
-      "#FFCCE4"
+      "#FFE7FA"
     ],
     "INTERACTIVE_MUTED": [
-      "#76566A"
+      "#80658D"
     ],
     "BACKGROUND_PRIMARY": [
-      "#171019"
+      "#171020"
     ],
     "BACKGROUND_SECONDARY": [
-      "#211622"
+      "#21162D"
     ],
     "BACKGROUND_SECONDARY_ALT": [
-      "#281B29"
+      "#281B36"
     ],
     "BACKGROUND_TERTIARY": [
-      "#100C13"
+      "#100B17"
     ],
     "BACKGROUND_ACCENT": [
-      "#59334D"
+      "#57336B"
     ],
     "BACKGROUND_FLOATING": [
-      "#211622"
+      "#21162D"
     ],
     "BACKGROUND_MOBILE_PRIMARY": [
-      "#171019"
+      "#171020"
     ],
     "BACKGROUND_MOBILE_SECONDARY": [
-      "#211622"
+      "#21162D"
     ],
     "BACKGROUND_NESTED_FLOATING": [
-      "#211622"
+      "#21162D"
     ],
     "BACKGROUND_MESSAGE_HOVER": [
-      "#352237"
+      "#342342"
     ],
     "BACKGROUND_MODIFIER_HOVER": [
-      "#493044"
+      "#3D294B"
     ],
     "BACKGROUND_MODIFIER_ACTIVE": [
-      "#59334D"
+      "#553667"
     ],
     "BACKGROUND_MODIFIER_SELECTED": [
-      "#59334D"
+      "#4B2E5C"
     ],
     "BACKGROUND_MODIFIER_ACCENT": [
-      "#493044"
+      "#493052"
     ],
     "SCROLLBAR_THIN_THUMB": [
-      "#87536F"
+      "#9866A8"
     ],
     "SCROLLBAR_THIN_TRACK": [
-      "#211622"
+      "#21162D"
     ],
     "SCROLLBAR_AUTO_THUMB": [
-      "#87536F"
+      "#9866A8"
     ],
     "SCROLLBAR_AUTO_TRACK": [
-      "#211622"
+      "#21162D"
     ],
     "CHANNELTEXTAREA_BACKGROUND": [
-      "#281B29"
+      "#281B36"
     ],
     "CHANNELS_DEFAULT": [
-      "#C18EAC"
+      "#CDA7D4"
     ],
     "TEXT_DANGER": [
-      "#FF6B91"
+      "#FF789F"
     ],
     "KEYBOARD": [
-      "#171019"
+      "#171020"
     ]
   },
   "rawColors": {
-    "PRIMARY_100": "#FFE8F3",
-    "PRIMARY_200": "#F5C6DE",
-    "PRIMARY_300": "#D98BB8",
-    "PRIMARY_360": "#C66C9D",
-    "PRIMARY_400": "#A84D7C",
-    "PRIMARY_500": "#793653",
-    "PRIMARY_600": "#211622",
-    "PRIMARY_630": "#281B29",
-    "PRIMARY_660": "#302034",
-    "PRIMARY_700": "#171019",
-    "PRIMARY_800": "#100C13",
-    "BRAND_260": "#F2B5D5",
-    "BRAND_360": "#D98BB8",
-    "BRAND_500": "#C66C9D",
-    "BRAND_560": "#A84D7C",
-    "WHITE_500": "#FFF4FA",
-    "YELLOW_300": "#F2C98B",
-    "GREEN_360": "#91C9A7",
-    "RED_400": "#FF6B91"
+    "PRIMARY_100": "#FCEBFA",
+    "PRIMARY_200": "#E9C9F0",
+    "PRIMARY_300": "#C99AE2",
+    "PRIMARY_360": "#B47BD4",
+    "PRIMARY_400": "#985FC0",
+    "PRIMARY_500": "#70428F",
+    "PRIMARY_600": "#21162D",
+    "PRIMARY_630": "#281B36",
+    "PRIMARY_660": "#30203F",
+    "PRIMARY_700": "#171020",
+    "PRIMARY_800": "#100B17",
+    "BRAND_260": "#F2B8E7",
+    "BRAND_360": "#D59BEA",
+    "BRAND_500": "#B47BD4",
+    "BRAND_560": "#985FC0",
+    "WHITE_500": "#FFF5FC",
+    "YELLOW_300": "#F2D19A",
+    "GREEN_360": "#9BCFB3",
+    "RED_400": "#FF789F"
   },
   "background": {
     "blur": 0,
     "url": "https://i.pinimg.com/1200x/3b/89/95/3b899550fc67929b2dc64140e1151deb.jpg",
     "alpha": 1,
-    "color": "#171019"
+    "color": "#171020"
   }
 }
