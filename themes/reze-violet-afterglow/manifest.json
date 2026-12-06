@@ -1,0 +1,22 @@
+{
+  "format": 1,
+  "id": "com.raku.reze-violet-afterglow",
+  "name": "Reze — Violet Afterglow",
+  "description": "Dark plum and electric violet colors with the original Reze background.",
+  "author": "Raku (https://github.com/Rakuu27)",
+  "version": "1.0.0",
+  "dependencies": {
+    "revenge.api": {
+      "version": ">=1 <2"
+    },
+    "discord": {
+      "version": "*"
+    },
+    "revenge.api.themes": {
+      "version": "*"
+    }
+  },
+  "dist": {
+    "script": "index.js"
+  }
+}
