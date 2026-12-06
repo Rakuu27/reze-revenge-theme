@@ -100,6 +100,54 @@
     ],
     "KEYBOARD": [
       "#171020"
+    ],
+    "TEXT_DEFAULT": [
+      "#F5E8F4"
+    ],
+    "TEXT_BRAND": [
+      "#D59BEA"
+    ],
+    "TEXT_POSITIVE": [
+      "#9BCFB3"
+    ],
+    "TEXT_WARNING": [
+      "#F2D19A"
+    ],
+    "BACKGROUND_BASE_LOWEST": [
+      "#100B17"
+    ],
+    "BACKGROUND_BASE_LOWER": [
+      "#171020"
+    ],
+    "BACKGROUND_BASE": [
+      "#21162D"
+    ],
+    "BACKGROUND_BASE_HIGH": [
+      "#281B36"
+    ],
+    "BACKGROUND_BASE_HIGHEST": [
+      "#30203F"
+    ],
+    "BACKGROUND_SURFACE": [
+      "#21162D"
+    ],
+    "BACKGROUND_SURFACE_HOVER": [
+      "#342342"
+    ],
+    "BACKGROUND_SURFACE_ACTIVE": [
+      "#493052"
+    ],
+    "BORDER_SUBTLE": [
+      "#493052"
+    ],
+    "BORDER_STRONG": [
+      "#70428F"
+    ],
+    "BRAND_500": [
+      "#B47BD4"
+    ],
+    "BRAND_560": [
+      "#985FC0"
     ]
   },
   "rawColors": {
